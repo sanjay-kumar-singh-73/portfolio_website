@@ -1,0 +1,75 @@
+.home{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    padding:50px;
+}
+
+.home-content{
+    margin-left: 100px;
+    /* margin-top:50px; */
+}
+
+.home .home-content h2{
+     font-size:20px;
+     font-weight:bold;
+     color: rgb(154, 98, 206);
+     margin-top:50px;
+}
+.home .home-content h1{
+     font-size:35px;
+     font-weight:bold;
+     color: rgb(228, 216, 239);
+}
+.home .home-content h4{
+     font-size:17px;
+     font-weight:bold;
+     color: rgb(236, 178, 97);
+}
+
+.home p{
+    margin-top:12px;
+    width:60%;
+    font-size:12px;
+}
+
+
+.home .social-icon{
+    display:flex;
+    align-items: center;
+    gap:30px;
+    margin: 20px 0;
+}
+
+.home .social-icon li {
+    width:44px;
+    height:44px;
+    border:none;
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    cursor:pointer;
+    outline:none;
+    border-radius:50%;
+    box-shadow:0 0 10px rgb(220, 220, 234);
+    transition: 0.4s;
+    font-size:20px;
+}
+
+.home .social-icon  li:hover{
+    box-shadow:  0 20px 30px blue;
+    border: 1px solid white;
+}
+
+#btn{
+    margin-top:20px;
+}
+
+
+.home .home-image img{
+    width:300px;
+    margin-top:60px;
+    margin-right:200px;
+    border-radius:50%;
+    box-shadow: 0 20px 30px blue;
+}
